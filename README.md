@@ -78,7 +78,8 @@ The same quickstart is runnable in four languages:
 
 | Area | Client/server version | Additional requirements |
 | --- | --- | --- |
-| Four-language quickstart | LittleHorse `1.2.1` | Language runtime listed above |
+| Java, Python, and Go quickstarts | LittleHorse `1.2.1` | Language runtime listed above |
+| .NET quickstart | LittleHorse `1.3.1` | .NET 8 SDK |
 | Java and Python concept examples | Client `1.3.0`; compatible server | Java 21+ or Python 3.10-3.13 |
 | Go concept examples | Client `1.3.0`; compatible server | Go 1.25+ |
 | TypeScript concept examples | Client `1.3.0`; compatible 1.3 server | Node.js 20+ |
