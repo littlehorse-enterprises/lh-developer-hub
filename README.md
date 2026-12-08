@@ -72,14 +72,14 @@ The same quickstart is runnable in four languages:
 | Java | Java 21+ | [`java/00-quickstart`](./examples/lh-server/java/00-quickstart/) |
 | Python | Python 3.10-3.13 | [`python/00-quickstart`](./examples/lh-server/python/00-quickstart/) |
 | Go | Go 1.24+ | [`go/00-quickstart`](./examples/lh-server/go/00-quickstart/) |
-| .NET | .NET 8+ | [`dotnet/00-quickstart`](./examples/lh-server/dotnet/00-quickstart/) |
+| .NET | .NET 10+ | [`dotnet/00-quickstart`](./examples/lh-server/dotnet/00-quickstart/) |
 
 ## Choose Compatible Examples
 
 | Area | Client/server version | Additional requirements |
 | --- | --- | --- |
 | Java, Python, and Go quickstarts | LittleHorse `1.2.1` | Language runtime listed above |
-| .NET quickstart | LittleHorse `1.3.1` | .NET 8 SDK |
+| .NET quickstart | LittleHorse `1.4.0` | .NET 10 SDK or later |
 | Java and Python concept examples | Client `1.3.0`; compatible server | Java 21+ or Python 3.10-3.13 |
 | Go concept examples | Client `1.3.0`; compatible server | Go 1.25+ |
 | TypeScript concept examples | Client `1.3.0`; compatible 1.3 server | Node.js 20+ |

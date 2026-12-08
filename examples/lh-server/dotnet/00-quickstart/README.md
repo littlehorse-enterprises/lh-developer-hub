@@ -1,6 +1,6 @@
 # .NET Quickstart: KYC Workflow
 
-This is the .NET implementation used by the [LittleHorse quickstart](https://littlehorse.io/docs/getting-started/quickstart). Use the .NET 8 SDK, LittleHorse Server 1.3.1, and `lhctl`. It registers the same `quickstart` workflow and metadata as the Java, Python, and Go versions.
+This is the .NET implementation used by the [LittleHorse quickstart](https://littlehorse.io/docs/getting-started/quickstart). Use the .NET 10 SDK or later, LittleHorse Server 1.4.0, and `lhctl`. It registers the same `quickstart` workflow and metadata as the Java, Python, and Go versions.
 
 ```bash
 cd examples/lh-server/dotnet/00-quickstart
